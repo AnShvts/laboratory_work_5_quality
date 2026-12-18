@@ -1,1 +1,8 @@
-# TODO: исключите .git, .venv, __pycache__, *.pyc, .env
+.git
+.venv
+__pycache__
+**/__pycache__
+*.pyc
+**/*.pyc
+.pytest_cache
+.env
